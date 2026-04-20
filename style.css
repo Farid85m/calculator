@@ -1,0 +1,50 @@
+body {
+  background: blue;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+}
+/* ---------------------------------------------- */
+.calculator {
+  background: black;
+  padding: 20px;
+  border-radius: 15px;
+  width: 260px;
+  border: 2px solid;
+}
+/* ----------------------------------- */
+.input {
+  color: white;
+  font-size: 32px;
+  margin-bottom: 15px;
+  padding: 10px;
+  background: #111;
+  border-radius: 10px;
+}
+/* --------------------------------------- */
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+/* ---------------------------------------------- */
+button {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+/* ---------------------------------------------- */
+.gray {
+  background: #a5a5a5;
+}
+/* ---------------------------------------------- */
+.orange {
+  background: orange;
+  color: white;
+}
+/* ---------------------------------------------- */
